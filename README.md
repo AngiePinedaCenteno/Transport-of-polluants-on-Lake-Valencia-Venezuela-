@@ -1,6 +1,6 @@
 # Transport-of-polluants-on-Lake-Valencia-Venezuela
 
-This repository contain the codes I made for the numerical 
+This repository contains the codes I made for the numerical 
 experiments of one of my researh collaborations, the article :
 
 M. Valera-López , A. A. Pineda, J. R. León (2017). 
