@@ -9,3 +9,6 @@ two stochastic models for modeling the transport of chlorophyll-a
 on Lake Valencia (Venezuela), Journal de la Société Française de 
 Statistique, 158:3, 35-61, ISSN:2102-6238
 
+Most of the code comments in the functions included in this repository 
+are written in Spanish.
+
